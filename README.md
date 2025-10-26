@@ -1,19 +1,11 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+From idea to functional tool.
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+I’m elated to share a project I just completed: 
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+a custom chrome extension built to solve a common workflow problem.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+The Problem: Needing a fast, simple way to store information especially links across various websites without context-switching.
 
-Happy Coding!
+The Solution: A lightweight JavaScript extension that, with a click, saves selected tab or saves copied information to the browser's storage.
+
+Even on a small scale, it’s incredibly satisfying to identify a need, architect a solution, and build a reliable tool. This is what I love most about being a developer—turning concepts into functional products.
